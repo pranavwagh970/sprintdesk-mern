@@ -76,6 +76,15 @@ npm start
 
 Open [http://localhost:5000](http://localhost:5000). MongoDB must be running. The build is served by Express.
 
+## Hosted deployment
+
+- [SprintDesk on Vercel](https://sprintdesk-mern.vercel.app) hosts the React interface.
+- [SprintDesk on Render](https://sprintdesk-mern.onrender.com) hosts the Express API.
+
+Vercel forwards `/api` requests to Render using `vercel.json`. Render needs a MongoDB connection string in its `MONGODB_URI` environment variable. The free Render instance may take a minute to start after inactivity.
+
+For a fork, create a Render web service using `render.yaml`, set `MONGODB_URI` in the Render dashboard, and update the API destination in `vercel.json` to your service URL before deploying to Vercel.
+
 ## Testing
 
 ```bash
